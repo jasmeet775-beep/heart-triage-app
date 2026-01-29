@@ -9,7 +9,7 @@ import webbrowser
 
 # --- 1. SETUP & CONFIGURATION ---
 
-API_KEY = "AIzaSyCgD-9bS0ECQEgvUHio6DCLITQmQm1FLzA"
+API_KEY = ""
 
 # Initialize Google Maps Client
 try:
